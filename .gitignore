@@ -1,0 +1,39 @@
+# --- Secrets & Environment Files ---
+.env
+*.env
+!config/config.example.env
+*.pem
+*.key
+credentials.json
+
+# --- Data Files (stored in Google Drive, not GitHub) ---
+data/raw/*
+data/processed/*
+data/features/*
+!data/README.md
+*.zip
+
+# --- Machine Learning Artifacts & Logs ---
+models/*
+logs/*
+*.pkl
+*.joblib
+*.log
+
+# --- Python & Jupyter Checkpoints ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# --- Temporary Office / Power BI Lock Files ---
+~$*
+*.tmp
+
+# --- OS & Editor Files ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
